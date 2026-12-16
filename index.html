@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DeveloperHub | Software &amp; AI Developers in Dubai, UAE</title>
+<meta name="description" content="DeveloperHub is a Dubai-based team of experienced software developers and AI developers. Full stack web applications, AI automation integration, AI agents and REST APIs.">
+<meta name="theme-color" content="#07080f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="DeveloperHub | Software &amp; AI Developers, Dubai">
+<meta property="og:description" content="Experienced software developers and AI developers based in Dubai. Full stack development and AI automation integration.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307080f'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' font-family='Arial' font-weight='700' font-size='26' fill='%237cf2d4'%3EDH%3C/text%3E%3C/svg%3E">
+<style>
+:root{--bg:#07080f;--bg2:#0d0f1c;--card:#11142400;--line:#ffffff14;--text:#e9ecf5;--muted:#9aa3b8;--a:#7cf2d4;--b:#8b7cff;--c:#ff7ab6}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1160px,92%);margin:0 auto}
+.glow{position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(600px 400px at 15% 10%,#8b7cff22,transparent 60%),radial-gradient(500px 400px at 85% 25%,#7cf2d41c,transparent 60%),radial-gradient(500px 400px at 60% 90%,#ff7ab614,transparent 60%)}
+header{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);background:#07080fcc;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+.brand{font-weight:800;font-size:1.2rem;letter-spacing:-.02em}
+.brand span{background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav a{margin-left:26px;color:var(--muted);font-size:.93rem;transition:color .2s}
+nav a:hover{color:var(--text)}
+main,footer{position:relative;z-index:1}
+section{padding:96px 0}
+.hero{padding:110px 0 90px;text-align:center}
+.pill{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:.85rem;color:var(--muted);background:#ffffff06}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--a);box-shadow:0 0 12px var(--a)}
+h1{font-size:clamp(2.3rem,5.6vw,4.3rem);line-height:1.08;letter-spacing:-.035em;margin:22px auto 18px;max-width:900px}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--a),var(--b) 55%,var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{color:var(--muted);font-size:1.12rem;max-width:680px;margin:0 auto}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:34px}
+.btn{padding:12px 22px;border-radius:12px;border:1px solid var(--line);font-weight:600;font-size:.95rem;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px);background:#ffffff0c}
+.btn.p{background:linear-gradient(90deg,var(--a),var(--b));color:#07080f;border:0}
+.faces{display:flex;justify-content:center;margin-top:46px}
+.faces img{width:62px;height:62px;border-radius:50%;object-fit:cover;border:3px solid var(--bg);margin-left:-14px;background:#1a1d2e}
+.faces img:first-child{margin-left:0}
+.stats{display:flex;justify-content:center;gap:48px;margin-top:40px;flex-wrap:wrap}
+.stats b{display:block;font-size:2rem;letter-spacing:-.03em}
+.stats small{color:var(--muted)}
+h2{font-size:clamp(1.8rem,3.4vw,2.6rem);letter-spacing:-.03em;margin-bottom:10px}
+.sub{color:var(--muted);max-width:640px;margin-bottom:44px}
+.eyebrow{color:var(--a);font-size:.8rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px}
+.grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.card{background:linear-gradient(180deg,#ffffff0a,#ffffff03);border:1px solid var(--line);border-radius:20px;padding:26px;transition:transform .3s,border-color .3s}
+.card:hover{transform:translateY(-4px);border-color:#ffffff2a}
+.team .card{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.photo{aspect-ratio:1/1;overflow:hidden;background:#151829;position:relative}
+.photo img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.card:hover .photo img{transform:scale(1.04)}
+.photo .role{position:absolute;left:14px;bottom:14px;background:#07080fd9;border:1px solid var(--line);backdrop-filter:blur(8px);padding:5px 12px;border-radius:99px;font-size:.8rem;font-weight:600}
+.team .body{padding:22px 24px 26px;display:flex;flex-direction:column;flex:1}
+.team h3{font-size:1.3rem;letter-spacing:-.02em}
+.team p{color:var(--muted);font-size:.95rem;margin:8px 0 16px}
+.tags{display:flex;flex-wrap:wrap;gap:7px;list-style:none}
+.tags li{font-size:.78rem;padding:4px 10px;border-radius:99px;background:#ffffff0a;border:1px solid var(--line);color:#cfd5e4}
+.links{margin-top:auto;padding-top:20px;display:flex;gap:16px;font-size:.9rem;font-weight:600}
+.links a{color:var(--a)}
+.links a:hover{text-decoration:underline}
+.svc h3{font-size:1.1rem;margin:14px 0 6px}
+.svc p{color:var(--muted);font-size:.94rem}
+.ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.3rem;background:linear-gradient(135deg,#7cf2d42a,#8b7cff2a);border:1px solid var(--line)}
+.proj .thumb{height:120px;border-radius:14px;margin-bottom:18px;display:flex;align-items:flex-end;padding:14px;font-weight:700;font-size:.9rem;color:#fff;background:linear-gradient(135deg,hsl(var(--h) 70% 45%),hsl(calc(var(--h) + 50) 70% 30%));position:relative}
+.proj .new{position:absolute;top:12px;right:12px;font-size:.72rem;background:#07080fcc;padding:3px 9px;border-radius:99px}
+.proj h3{font-size:1.15rem}
+.proj p{color:var(--muted);font-size:.94rem;margin:6px 0 14px}
+.proj .links{padding-top:18px}
+.stack{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:10px}
+.stack span{padding:9px 16px;border-radius:12px;border:1px solid var(--line);background:#ffffff06;font-size:.92rem}
+.contact .card h3{font-size:1rem;margin-bottom:4px}
+.contact .card p{color:var(--muted);font-size:.94rem;word-break:break-word}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+@media (max-width:760px){nav{display:none}section{padding:72px 0}.stats{gap:28px}}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="glow" aria-hidden="true"></div>
+<header><div class="wrap">
+<a class="brand" href="#top">Developer<span>Hub</span></a>
+<nav aria-label="Primary"><a href="#team">Team</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#stack">Stack</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+<span class="pill"><i></i>Dubai based · Available for projects</span>
+<h1>We are experienced <em>software developers &amp; AI developers</em></h1>
+<p class="lead">A Dubai-based team building full stack web applications, REST APIs, AI agents and AI automation integrations for businesses in the UAE and worldwide.</p>
+<div class="cta"><a class="btn p" href="#projects">View our projects</a><a class="btn" href="#team">Meet the team</a><a class="btn" href="#contact">Contact us</a></div>
+<div class="faces" aria-hidden="true"><img src="WhatsApp_Image_2026-12-11_at_12_15_09_PM_1.jpeg" alt=""><img src="https://thameena-parveen-personal-portfolio.vercel.app/profile.jpg" alt=""><img src="1796828509755.jfif" alt=""></div>
+<div class="stats"><div><b>3</b><small>developers</small></div><div><b>6</b><small>live projects</small></div><div><b>4+</b><small>years experience</small></div></div>
+</div></section>
+
+<section id="team" class="team"><div class="wrap">
+<p class="eyebrow">The team</p>
+<h2>Meet DeveloperHub</h2>
+<p class="sub">Three developers covering the full stack, from backend architecture to AI agents and automation.</p>
+<div class="grid">
+
+<article class="card rv">
+<div class="photo"><img src="WhatsApp_Image_2026-12-11_at_12_15_09_PM_1.jpeg" alt="Muhammad Jabir" loading="lazy"><span class="role">Full Stack Developer</span></div>
+<div class="body">
+<h3>Muhammad Jabir</h3>
+<p>4+ years building Laravel and PHP 8+ backends, Vue.js and React frontends, real-time systems and AI automation integrations.</p>
+<ul class="tags"><li>Laravel</li><li>PHP 8+</li><li>Vue.js</li><li>React</li><li>Node.js</li><li>MySQL</li><li>Redis</li><li>WebSockets</li><li>AI automation</li></ul>
+<div class="links"><a href="https://muhammadjabir321khan.github.io/" target="_blank" rel="noopener">Portfolio ↗</a><a href="https://github.com/muhammadjabir321khan" target="_blank" rel="noopener">GitHub ↗</a></div>
+</div></article>
+
+<article class="card rv">
+<div class="photo"><img src="https://thameena-parveen-personal-portfolio.vercel.app/profile.jpg" alt="Thameena Parveen" loading="lazy" style="object-position:center 20%"><span class="role">Full Stack Software Developer</span></div>
+<div class="body">
+<h3>Thameena Parveen</h3>
+<p>Full stack developer skilled in Python, Django and React, building AI-powered platforms with LLMs, RAG pipelines and automation.</p>
+<ul class="tags"><li>Python</li><li>Django</li><li>React.js</li><li>REST APIs</li><li>PostgreSQL</li><li>OpenAI API</li><li>Gemini AI</li><li>RAG</li></ul>
+<div class="links"><a href="https://thameena-parveen-personal-portfolio.vercel.app/" target="_blank" rel="noopener">Portfolio ↗</a></div>
+</div></article>
+
+<article class="card rv">
+<div class="photo"><img src="1796828509755.jfif" alt="Humma" loading="lazy" style="object-position:center 25%"><span class="role">AI Developer</span></div>
+<div class="body">
+<h3>Humma</h3>
+<p>AI developer focused on building AI agents, chatbots and automation workflows that plug into real business systems.</p>
+<ul class="tags"><li>AI agents</li><li>LLM integration</li><li>Prompt engineering</li><li>Automation workflows</li><li>Chatbots</li></ul>
+<div class="links"><a href="#contact">Work with us ↗</a></div>
+</div></article>
+
+</div></div></section>
+
+<section id="services" class="svc"><div class="wrap">
+<p class="eyebrow">What we do</p>
+<h2>Services</h2>
+<p class="sub">End-to-end delivery: requirements, design, backend, frontend, AI integration and deployment.</p>
+<div class="grid">
+<div class="card rv"><div class="ic">⚙️</div><h3>Full stack web development</h3><p>Laravel, Django and Node.js backends with Vue.js or React frontends.</p></div>
+<div class="card rv"><div class="ic">🤖</div><h3>AI automation integration</h3><p>LLM-powered workflows, email automation and RAG pipelines added to your existing systems.</p></div>
+<div class="card rv"><div class="ic">📞</div><h3>AI agents &amp; voice AI</h3><p>AI calling agents, chatbots and WhatsApp automation that qualify leads and handle support.</p></div>
+<div class="card rv"><div class="ic">🔌</div><h3>REST APIs &amp; integrations</h3><p>Designing, documenting and integrating APIs, CRMs and third-party services.</p></div>
+<div class="card rv"><div class="ic">⚡</div><h3>Real-time systems</h3><p>WebSockets, Socket.io and Pusher for live updates and event broadcasting.</p></div>
+<div class="card rv"><div class="ic">🚀</div><h3>Performance &amp; upgrades</h3><p>Query tuning, Redis caching and modernising legacy codebases.</p></div>
+</div></div></section>
+
+<section id="projects" class="proj"><div class="wrap">
+<p class="eyebrow">Portfolio</p>
+<h2>Featured projects</h2>
+<p class="sub">Live platforms our team has built.</p>
+<div class="grid">
+<article class="card rv"><div class="thumb" style="--h:40">apexaora.com<span class="new">New</span></div><h3>ApexAora</h3><p>Premium fintech wallet and digital asset investment platform with AI-driven insights.</p><ul class="tags"><li>Fintech</li><li>Investor portal</li><li>Digital assets</li></ul><div class="links"><a href="https://apexaora.com/" target="_blank" rel="noopener">Live site ↗</a></div></article>
+<article class="card rv"><div class="thumb" style="--h:165">callingtap.com<span class="new">AI</span></div><h3>CallingTap</h3><p>AI development: self-hosted, white-label voice AI platform for AI calling agents, with CRM and WhatsApp automation.</p><ul class="tags"><li>AI development</li><li>Voice AI</li><li>AI automation</li><li>CRM</li></ul><div class="links"><a href="https://callingtap.com/" target="_blank" rel="noopener">Live site ↗</a></div></article>
+<article class="card rv"><div class="thumb" style="--h:215">interapptive.news</div><h3>Interapptive</h3><p>Interactive news platform with live updates and event broadcasting.</p><ul class="tags"><li>Laravel</li><li>Vue.js</li><li>WebSockets</li></ul><div class="links"><a href="https://redesign.interapptive.news/" target="_blank" rel="noopener">Live site ↗</a></div></article>
+<article class="card rv"><div class="thumb" style="--h:260">eleasing.pro</div><h3>eLeasing Pro</h3><p>Leasing and asset management system with role-based access, invoice automation and reporting.</p><ul class="tags"><li>Role-based access</li><li>Invoice automation</li><li>Reporting</li></ul><div class="links"><a href="https://eleasing.pro/" target="_blank" rel="noopener">Live site ↗</a></div></article>
+<article class="card rv"><div class="thumb" style="--h:190">brandgenius.agency</div><h3>Brand Genius Agency</h3><p>Zip-code-targeted lead generation platform for US home improvement companies.</p><ul class="tags"><li>Geo-targeting</li><li>CRM integration</li></ul><div class="links"><a href="https://brandgenius.agency/" target="_blank" rel="noopener">Live site ↗</a></div></article>
+<article class="card rv"><div class="thumb" style="--h:300">bnbstay.co.uk</div><h3>BNB Stay</h3><p>Short-term property rental and booking platform for the UK.</p><ul class="tags"><li>Bookings</li><li>Rentals</li></ul><div class="links"><a href="https://bnbstay.co.uk/" target="_blank" rel="noopener">Live site ↗</a></div></article>
+</div></div></section>
+
+<section id="stack"><div class="wrap" style="text-align:center">
+<p class="eyebrow">Tech stack</p>
+<h2>Tools we work with</h2>
+<div class="stack rv"><span>Laravel</span><span>PHP 8+</span><span>Python</span><span>Django</span><span>Node.js</span><span>React</span><span>Vue.js</span><span>MySQL</span><span>PostgreSQL</span><span>MongoDB</span><span>Redis</span><span>WebSockets</span><span>OpenAI API</span><span>Gemini AI</span><span>RAG</span><span>Voice AI</span><span>Docker</span><span>AWS</span><span>Vercel</span></div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+<p class="eyebrow">Get in touch</p>
+<h2>Let's build something</h2>
+<p class="sub">Based in Dubai and working with clients across the UAE and worldwide.</p>
+<div class="grid">
+<a class="card rv" href="mailto:jabirmuhammad126@gmail.com"><h3>Email</h3><p>jabirmuhammad126@gmail.com</p></a>
+<a class="card rv" href="https://wa.me/971545658306" target="_blank" rel="noopener"><h3>WhatsApp</h3><p>+971 54 565 8306</p></a>
+<a class="card rv" href="mailto:thameenaparveenofficial@gmail.com"><h3>Email (Thameena)</h3><p>thameenaparveenofficial@gmail.com</p></a>
+<div class="card rv"><h3>Location</h3><p>Dubai, United Arab Emirates</p></div>
+</div></div></section>
+</main>
+
+<footer><div class="wrap"><p>© <span id="y">2026</span> DeveloperHub. Dubai, UAE.</p><p>Software &amp; AI developers</p></div></footer>
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
